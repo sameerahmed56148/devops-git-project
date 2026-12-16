@@ -1,19 +1,19 @@
 # Git Workflow Documentation
 
-## 1. Repository Initialization
-Created a local Git repository using git init.
+## Repository
+Initialized using git init.
 
-## 2. Branching Strategy
-Created main, dev and feature branches.
+## Branches
+- main
+- dev
+- feature/update-readme
 
-## 3. Commits
-Used meaningful commit messages to track changes.
+## Version Control
+Used Git commits to track project changes.
 
-## 4. Pull Requests
-Used GitHub pull requests to merge feature branches.
+## Pull Requests
+Feature branch will be merged into dev.
+Dev branch will be merged into main.
 
-## 5. Git Tags
-Created a version tag for the project.
-
-## 6. Git Ignore
-Added .gitignore to exclude unnecessary files.
+## Git Tags
+Created version tag v1.0.
