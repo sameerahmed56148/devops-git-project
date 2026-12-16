@@ -1,0 +1,16 @@
+# Temporary files
+*.tmp
+*.log
+
+# Environment files
+.env
+
+# Dependencies
+node_modules/
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
